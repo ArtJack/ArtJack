@@ -1,4 +1,4 @@
-# Evgenii (Eugene) Menshikov
+# Eugene Menshikov
 
 ### AI Automation Engineer — I build AI systems and test them end to end.
 
