@@ -1,6 +1,6 @@
 # Eugene Menshikov
 
-### AI Automation Engineer — I build AI systems and test them end to end.
+### Fractional CTO at [NGCC5](https://ngcc5.com) · AI Automation Engineer — I build AI systems and test them end to end.
 
 I work **spec-first** — requirements → design → build → test → deploy — so what I ship survives
 contact with real users. That QA discipline is the part most AI work skips, and it's my edge.
@@ -12,17 +12,17 @@ Everything below is running, tested, and readable.
 
 ### 📌 At a glance
 
-- **Production LLM pipeline, live:** [ifta-agent](https://www.artjeck.com/work/ifta) (case study; the code is private) files real quarterly IFTA fuel-tax returns for an interstate carrier — **617 automated tests**, backtested against a real state filing **to the penny**, ~$0.10 model cost per reviewed return. Its LLM review agent (**17 grounded tools**) caught filing errors the manual process had been making for years.
-- **Published AI QA agent:** [verdict](https://github.com/ArtJack/verdict) — baseline → delta runs, a fact harness (the model judges, the system measures), signed run history, an exit-code CI gate. **73 tagged releases, 1,338 tests**, seven scored eval fixtures plus a 40-instance SWE-bench Verified key, with the **misses published alongside the 8/8s**. Run on strangers' repos, it found a data-loss bug and a **4,595-day-old** permissions bug in boltons, both reported upstream.
+- **Production LLM pipeline, live:** [ifta-agent](https://www.artjeck.com/work/ifta) (case study; the code is private) files real quarterly IFTA fuel-tax returns for an interstate carrier — **661 automated tests**, backtested against a real state filing **to the penny**, ~$0.10 model cost per reviewed return. Its LLM review agent (**17 grounded tools**) caught filing errors the manual process had been making for years.
+- **Published AI QA agent:** [verdict](https://github.com/ArtJack/verdict) — baseline → delta runs, a fact harness (the model judges, the system measures), signed run history, an exit-code CI gate. **88 tagged releases, 3,021 tests**, eight scored eval fixtures plus a 40-instance SWE-bench Verified key, with the **misses published alongside the 8/8s**. Run on strangers' repos, it found a data-loss bug and a **4,595-day-old** permissions bug in boltons, both reported upstream.
 - **Human-in-the-loop by architecture:** an 8-marketplace commerce engine where irreversible actions are **structurally gated** behind human approval — no approved grant, no code path to the write.
 - **Stack:** Python · TypeScript · FastAPI · Next.js · Anthropic SDK · MCP (**3 servers built from scratch — one listed in the official [MCP Server Registry](https://registry.modelcontextprotocol.io/)**) · RAG/Qdrant · Ollama/LiteLLM self-hosted lab.
-- **Open to:** AI engineering · AI automation · QA — remote (US), Sacramento, or SF Bay Area. Also available for **freelance builds** via [ArtJack Technology](https://www.artjeck.com).
+- **Now:** Fractional CTO at [NGCC5](https://ngcc5.com), leading Pion's engineering since August 2026. Also available for **fractional engineering leadership** and **freelance builds** via [ArtJeck Technology](https://www.artjeck.com).
 
 ### 🚀 Flagship work
 
 | Project | What it is |
 | --- | --- |
-| **[ifta-agent](https://www.artjeck.com/work/ifta)** (case study; code private) | Production IFTA fuel-tax filing pipeline for interstate carriers. Deterministic math computes every number on the form; an LLM review agent over **17 grounded tools** audits each return against the rulebook and the client's filing history — it caught errors humans had been making for years. **617 tests**, penny-accurate regression, ~$0.10/filing. *Live, filing every quarter for a paying carrier.* |
+| **[ifta-agent](https://www.artjeck.com/work/ifta)** (case study; code private) | Production IFTA fuel-tax filing pipeline for interstate carriers. Deterministic math computes every number on the form; an LLM review agent over **17 grounded tools** audits each return against the rulebook and the client's filing history — it caught errors humans had been making for years. **661 tests**, penny-accurate regression, ~$0.10/filing. *Live, filing every quarter for a paying carrier.* |
 | **[verdict](https://github.com/ArtJack/verdict)** | A skeptical **AI QA agent with memory**: baseline → delta runs (NEW/REGRESSED), a **fact harness** so every count is measured rather than composed, a **signed run history** its own audit made imitation-proof, flaky quarantine with expiry, and an exit-code **release gate for CI**. Ships **`verdict-qa-mcp`**, a read-only MCP server **listed in the official MCP Server Registry**, runs as **five skills in any coding agent** (`npx skills add ArtJack/verdict`), and has a **local tier** where an 8B model on Ollama carries unattended nights on zero Claude tokens. Seven scored eval fixtures and a 40-instance **SWE-bench Verified** key, **misses published** — including the control arm, where plain Claude Code located the defects just as well at under a seventh of the cost. |
 | **[sales-agent-showcase](https://github.com/ArtJack/sales-agent-showcase)** | Clean-room showcase of a multi-marketplace commerce agent running a live resale business. **Irreversible actions are human-gated structurally** — the reprice call asserts its own execution grant, so there is no code path to the write without an approved approval. 30 tests, CI, runnable on synthetic data. |
 | **[second-brain](https://github.com/ArtJack/second-brain)** | Local-first **RAG** assistant: answers only from your own notes, docs and code, every claim **cited to source**, graded by an eval harness with citation grading. Exposed over **MCP**. |
@@ -57,7 +57,7 @@ this domain; most people in it can't build software for it. That overlap is wher
 ### 🤝 Work with me
 
 I'm open to AI engineering, AI automation, and QA roles — remote (US), Sacramento, or SF Bay Area.
-**Need something built?** [ArtJack Technology](https://www.artjeck.com) ships websites, e-commerce, AI automation,
+**Need something built?** [ArtJeck Technology](https://www.artjeck.com) ships websites, e-commerce, AI automation,
 and compliance pipelines for small businesses — fixed scope, tested, documented.
 
 <sub>✉️ hello@artjeck.com · 🌐 [artjeck.com](https://www.artjeck.com) · 💼 [linkedin.com/in/evgenii-menshikov](https://www.linkedin.com/in/evgenii-menshikov)</sub>
