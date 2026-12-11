@@ -54,6 +54,10 @@ Years of building and supporting **compliance and back-office systems for small 
 IFTA filing, Bill of Lading parsing, fuel-tax reconciliation, DOT/ELD data. Most engineers never see
 this domain; most people in it can't build software for it. That overlap is where my best work comes from.
 
+### 🎓 Credentials
+
+- **[Microsoft Applied Skills: Get started with identities and access using Microsoft Entra](https://learn.microsoft.com/api/credentials/share/en-us/EvgeniiMenshikov-0161/22A2D0242ABC35F9?sharingId=9EE3FE84E19B180D)** — Microsoft, December 2026. A hands-on lab graded by Microsoft in a lab tenant: users, groups and licenses, password protection, self-service password reset, MFA and Conditional Access. Credential ID `22A2D0242ABC35F9`; the link opens Microsoft's own verification page.
+
 ### 🤝 Work with me
 
 I'm open to AI engineering, AI automation, and QA roles — remote (US), Sacramento, or SF Bay Area.
